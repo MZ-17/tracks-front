@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "code": "INFO",
+    "nom": "Informatique",
+    "description": "Formation aux métiers du développement logiciel, des réseaux et des systèmes d'information.",
+    "chef_departement": "Dr. Kamga Paul",
+    "email": "informatique@iuc.cm",
+    "telephone": "+237 690 00 00 01"
+  },
+  {
+    "id": 2,
+    "code": "GEST",
+    "nom": "Gestion",
+    "description": "Formation en comptabilité, finance, marketing et management des organisations.",
+    "chef_departement": "Mme Ngo Bayiha Claire",
+    "email": "gestion@iuc.cm",
+    "telephone": "+237 690 00 00 02"
+  },
+  {
+    "id": 3,
+    "code": "GEI",
+    "nom": "Génie Électrique et Industriel",
+    "description": "Formation en électrotechnique, automatisme et maintenance industrielle.",
+    "chef_departement": "Pr. Tchinda René",
+    "email": "genie.electrique@iuc.cm",
+    "telephone": "+237 690 00 00 03"
+  },
+  {
+    "id": 4,
+    "code": "TEL",
+    "nom": "Télécommunications",
+    "description": "Formation aux réseaux de télécommunication, transmission et sécurité des réseaux.",
+    "chef_departement": "Dr. Mbarga Serge",
+    "email": "telecom@iuc.cm",
+    "telephone": "+237 690 00 00 04"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "code": "GL",
+    "nom": "Génie Logiciel",
+    "niveau": "Licence",
+    "duree": 3,
+    "departement_id": 1,
+    "description": "Conception et développement d'applications web, mobiles et desktop."
+  },
+  {
+    "id": 2,
+    "code": "RS",
+    "nom": "Réseaux et Systèmes",
+    "niveau": "Licence",
+    "duree": 3,
+    "departement_id": 1,
+    "description": "Administration des systèmes et des infrastructures réseau."
+  },
+  {
+    "id": 3,
+    "code": "SI",
+    "nom": "Systèmes d'Information",
+    "niveau": "Master",
+    "duree": 2,
+    "departement_id": 1,
+    "description": "Pilotage et urbanisation des systèmes d'information (ERP, BI)."
+  },
+  {
+    "id": 4,
+    "code": "CF",
+    "nom": "Comptabilité et Finance",
+    "niveau": "Licence",
+    "duree": 3,
+    "departement_id": 2,
+    "description": "Tenue de la comptabilité, analyse financière et fiscalité."
+  },
+  {
+    "id": 5,
+    "code": "MKT",
+    "nom": "Marketing et Commerce",
+    "niveau": "Licence",
+    "duree": 3,
+    "departement_id": 2,
+    "description": "Stratégie commerciale, marketing digital et négociation."
+  },
+  {
+    "id": 6,
+    "code": "ET",
+    "nom": "Électrotechnique",
+    "niveau": "BTS",
+    "duree": 2,
+    "departement_id": 3,
+    "description": "Installation et maintenance des équipements électriques."
+  },
+  {
+    "id": 7,
+    "code": "AI",
+    "nom": "Automatisme Industriel",
+    "niveau": "Licence",
+    "duree": 3,
+    "departement_id": 3,
+    "description": "Programmation d'automates et supervision de systèmes industriels."
+  },
+  {
+    "id": 8,
+    "code": "RT",
+    "nom": "Réseaux et Télécoms",
+    "niveau": "Licence",
+    "duree": 3,
+    "departement_id": 4,
+    "description": "Déploiement et exploitation des réseaux de télécommunication."
+  }
+]

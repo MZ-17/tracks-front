@@ -1,0 +1,83 @@
+{
+    "departements": [
+        {
+            "id_departement": 1,
+            "nom_departement": "Genie Informatique",
+            "description_departement": "Formation aux medias",
+            "sigle_departement": "GI",
+            "logo_departement": "/logos/gi.svg",
+            "created_at": "2020-10-04T08:00:00Z"
+        },
+        {
+            "id_departement": 2,
+            "nom_departement": "Genie Logiciel",
+            "description_departement": "Formation et integration aux logiciels",
+            "sigle_departement": "GL",
+            "logo_departement": "/logos/gl.svg",
+            "created_at": "2020-09-14T08:42:00Z"
+        },
+        {
+            "id_departement": 3,
+            "nom_departement": "PREPA",
+            "description_departement": "Classes preparatoire",
+            "sigle_departement": "PREPA",
+            "logo_departement": "/logos/prepa.svg",
+            "created_at": "2020-10-22T10:01:50Z"
+        },
+        {
+            "id_departement": 4,
+            "nom_departement": "Genie Electrique",
+            "description_departement": "Formation en energie, electrotechnique et automatisme industriel",
+            "sigle_departement": "GE",
+            "logo_departement": "/logos/ge.svg",
+            "created_at": "2020-11-02T09:30:00Z"
+        },
+        {
+            "id_departement": 5,
+            "nom_departement": "Genie Civil",
+            "description_departement": "Formation en conception et construction des ouvrages",
+            "sigle_departement": "GC",
+            "logo_departement": "/logos/gc.svg",
+            "created_at": "2020-11-09T09:30:00Z"
+        },
+        {
+            "id_departement": 6,
+            "nom_departement": "Gestion",
+            "description_departement": "Formation en management, finance et comptabilite",
+            "sigle_departement": "GEST",
+            "logo_departement": "/logos/gestion.svg",
+            "created_at": "2020-11-16T09:30:00Z"
+        },
+        {
+            "id_departement": 7,
+            "nom_departement": "Telecommunications",
+            "description_departement": "Formation aux reseaux de communication et aux technologies telecoms",
+            "sigle_departement": "TC",
+            "logo_departement": "/logos/tc.svg",
+            "created_at": "2020-11-23T09:30:00Z"
+        }
+    ],
+    "filieres": [
+        {
+            "code_filiere": "GI-GL",
+            "id_departement": 2,
+            "nom_filiere": "Génie Logiciel",
+            "description_filiere": "Conception, développement et maintenance d'applications logicielles.",
+            "duree_filiere": 3
+        },
+        {
+            "code_filiere": "GI-IA",
+            "id_departement": 1,
+            "nom_filiere": "Intelligence Artificielle",
+            "description_filiere": "Apprentissage automatique, science des données et systèmes intelligents.",
+            "duree_filiere": 3
+        },
+        {
+            "code_filiere": "TC-RES",
+            "id_departement": 7,
+            "nom_filiere": "Réseaux et Télécoms",
+            "description_filiere": "Administration réseau, sécurité et infrastructures de communication.",
+            "duree_filiere": 3
+        }
+    ]
+}
